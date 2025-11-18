@@ -1,0 +1,39 @@
+[
+  {
+    "accountNumber": "123",
+    "balance": 3000.0,
+    "history": [
+      "Đã nạp: 5000.0    Số dư hiện tại: 5000.0",
+      "Đã rút: 2000.0    Số dư hiện tại: 3000.0",
+      "Đã chuyển: 2000.0 đến TK: 11111    Số dư hiện tại: 1000.0",
+      "Đã nhận: 2000.0    Người chuyển: 11111    Nội dung: toi ko phai gai"
+    ]
+  },
+  {
+    "accountNumber": "11111",
+    "balance": 7650.0,
+    "history": [
+      "Đã nhận: 150.0    Người chuyển: 12345    Nội dung: đêm qua em tuyệt lắm",
+      "Đã nhận: 2000.0    Người chuyển: 123    Nội dung: đêm qua em đẹp lắm",
+      "Đã chuyển: 2000.0 đến TK: 123    Số dư hiện tại: 7650.0",
+      "Đã nạp: 1500.0    Số dư hiện tại: 9150.0",
+      "Đã chuyển: 1500.0 đến TK: 12345    Nội dung: abc    Số dư hiện tại: 7650.0"
+    ]
+  },
+  {
+    "accountNumber": "12345",
+    "balance": 144905.0,
+    "history": [
+      "Đã nạp: 125555.0    Số dư hiện tại: 130555.0",
+      "Đã rút: 2000.0    Số dư hiện tại: 128555.0",
+      "Đã chuyển: 150.0 đến TK: 11111    Số dư hiện tại: 128405.0",
+      "Đã nhận: 1500.0    Người chuyển: 11111    Nội dung: abc",
+      "Đã nạp: 15000.0    Số dư hiện tại: 144905.0"
+    ]
+  },
+  {
+    "accountNumber": "67890",
+    "balance": 10000.0,
+    "history": []
+  }
+]
